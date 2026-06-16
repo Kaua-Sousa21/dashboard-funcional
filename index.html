@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Logístico</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Dashboard Inteligente de Monitoramento Logístico</h1>
+    <p>Análise de atrasos, transportadoras críticas e regiões problemáticas</p>
+  </header>
+
+  <main>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total de Entregas</h3>
+        <p id="totalEntregas"></p>
+      </div>
+
+      <div class="card atraso">
+        <h3>Entregas Atrasadas</h3>
+        <p id="entregasAtrasadas"></p>
+      </div>
+
+      <div class="card">
+        <h3>% de Atraso</h3>
+        <p id="percentualAtraso"></p>
+      </div>
+
+      <div class="card critica">
+        <h3>Maior Atraso</h3>
+        <p id="maiorAtraso"></p>
+      </div>
+    </section>
+
+    <section class="filtros">
+      <label>Filtrar por região:</label>
+      <select id="filtroRegiao">
+        <option value="todos">Todas</option>
+      </select>
+
+      <label>Filtrar por transportadora:</label>
+      <select id="filtroTransportadora">
+        <option value="todos">Todas</option>
+      </select>
+    </section>
+
+    <section class="graficos">
+      <div class="grafico">
+        <h2>Atrasos por Transportadora</h2>
+        <canvas id="graficoTransportadora"></canvas>
+      </div>
+
+      <div class="grafico">
+        <h2>Atrasos por Região</h2>
+        <canvas id="graficoRegiao"></canvas>
+      </div>
+    </section>
+
+    <section class="ranking">
+      <h2>Ranking de Entregas Críticas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Transportadora</th>
+            <th>Região</th>
+            <th>Prazo</th>
+            <th>Dias Reais</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tabelaEntregas"></tbody>
+      </table>
+    </section>
+
+    <section class="explicacao">
+      <h2>Explicação da lógica utilizada</h2>
+      <p>
+        O dashboard foi construído com base na comparação entre o prazo previsto e os dias reais de cada entrega.
+        Uma entrega foi considerada atrasada quando os dias reais foram maiores que o prazo estipulado.
+      </p>
+      <p>
+        As informações foram organizadas em indicadores, gráficos, filtros e tabela de ranking para facilitar a
+        identificação rápida das transportadoras, regiões e entregas mais críticas.
+      </p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

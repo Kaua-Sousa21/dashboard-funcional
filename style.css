@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(135deg, #4b0082, #7b2cbf);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+main {
+  padding: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px #0002;
+  text-align: center;
+}
+
+.card h3 {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4b0082;
+}
+
+.atraso p {
+  color: #e63946;
+}
+
+.critica p {
+  color: #ff9f1e;
+}
+
+.filtros {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.filtros label {
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.filtros select {
+  margin-right: 20px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.graficos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.grafico {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.grafico h2,
+.ranking h2,
+.explicacao h2 {
+  margin-bottom: 15px;
+  color: #4b0082;
+}
+
+.ranking,
+.explicacao {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px #0002;
+  margin-bottom: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #4b0082;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.status-ok {
+  color: green;
+  font-weight: bold;
+}
+
+.status-atrasado {
+  color: red;
+  font-weight: bold;
+}
+
+tr.critico {
+  background: #ffe5e5;
+}
+
+.explicacao p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
